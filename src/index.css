@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-obsidian: #090807;
+  --color-charcoal: #12100E;
+  --color-bronze-dark: #1A1613;
+  --color-gold: #C9A461;
+  --color-gold-bright: #DFBE7D;
+  --color-copper: #B87344;
+  --color-cream: #F3ECE0;
+  --color-sand: #A89E8E;
+}
+
+@layer base {
+  html {
+    background-color: #090807;
+    color: #F3ECE0;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #090807;
+    color: #F3ECE0;
+    overflow-x: clip;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  :focus-visible {
+    outline: 2px solid #C9A461;
+    outline-offset: 3px;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom hairline scroll progress & quiet scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090807;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 164, 97, 0.28);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 164, 97, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

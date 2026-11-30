@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Planet — Luxury Indian Vegetarian Dining",
+  "description": "An experience beyond dining. Discover the richness of Indian vegetarian cuisine, crafted with passion and served with elegance at Hotel Planet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
